@@ -4,7 +4,58 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dhruv Kuchhal – AI Engineer</title>
-<meta name="description" content="Dhruv Kuchhal is an AI engineer in Bengaluru working on retrieval, call intelligence and LLM backends.">
+<meta name="description" content="Dhruv Kuchhal is an AI engineer in Bengaluru working on search, retrieval, RAG and LLM backends in production.">
+<link rel="canonical" href="https://fighterdhruv8.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dhruv Kuchhal">
+<meta property="og:title" content="Dhruv Kuchhal – AI Engineer">
+<meta property="og:description" content="Dhruv Kuchhal is an AI engineer in Bengaluru working on search, retrieval, RAG and LLM backends in production.">
+<meta property="og:url" content="https://fighterdhruv8.github.io/">
+<meta property="og:image" content="https://fighterdhruv8.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dhruv Kuchhal, AI Engineer in Bengaluru">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dhruv Kuchhal – AI Engineer">
+<meta name="twitter:description" content="Dhruv Kuchhal is an AI engineer in Bengaluru working on search, retrieval, RAG and LLM backends in production.">
+<meta name="twitter:image" content="https://fighterdhruv8.github.io/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Dhruv Kuchhal",
+  "url": "https://fighterdhruv8.github.io/",
+  "image": "https://fighterdhruv8.github.io/og-image.png",
+  "jobTitle": "AI Engineer",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Sponte Intelligence"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Bengaluru",
+    "addressRegion": "Karnataka",
+    "addressCountry": "IN"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Vellore Institute of Technology"
+  },
+  "knowsAbout": [
+    "Retrieval-augmented generation",
+    "Search and retrieval",
+    "LLM systems",
+    "FastAPI",
+    "Python",
+    "PostgreSQL",
+    "Natural language processing"
+  ],
+  "sameAs": [
+    "https://github.com/FighterDhruv8",
+    "https://www.linkedin.com/in/dhruv-kuchhal-63518922a/"
+  ]
+}
+</script>
 <meta name="theme-color" content="#F4F6F3">
 <script>
 try{var t=localStorage.getItem('dk-portfolio-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}
@@ -56,8 +107,11 @@ nav a:hover{color:var(--ink)}
 /* Hero */
 .hero{padding:5rem 0 3.5rem}
 .hero h1{font:700 clamp(2.75rem,8vw,5rem)/1 var(--display);letter-spacing:-.03em;margin-bottom:1.25rem}
-.hero .lede{font-size:1.25rem;max-width:36rem;color:var(--muted);margin-bottom:2.25rem}
+.hero .lede{font-size:1.25rem;max-width:36rem;color:var(--muted);margin-bottom:1.25rem}
 .hero .lede strong{color:var(--ink);font-weight:600}
+.glance{display:flex;flex-wrap:wrap;gap:.4rem .5rem;list-style:none;margin-bottom:1.75rem;max-width:40rem}
+.glance li{font:400 .85rem var(--mono);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.2rem .6rem}
+.hero-cta{margin-bottom:2.25rem}
 .search{max-width:40rem}
 .search label{display:block;font-weight:600;margin-bottom:.5rem}
 .search .field{display:flex;align-items:center;gap:.75rem;background:var(--bg);border:2px solid var(--ink);border-radius:10px;padding:.25rem .9rem}
@@ -160,7 +214,14 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
 <section class="hero" id="top">
   <div class="wrap">
     <h1>Dhruv Kuchhal</h1>
-    <p class="lede">AI engineer in Bengaluru at <strong>Sponte Intelligence</strong>, improving retrieval and real-time call intelligence. Before that, I built FastAPI backends and LLM tooling at zeeproc.</p>
+    <p class="lede">AI engineer in Bengaluru at <strong>Sponte Intelligence</strong>, improving search, retrieval and real-time call intelligence in production RAG systems. Before that, I built FastAPI backends and LLM tooling at zeeproc.</p>
+    <ul class="glance" aria-label="Core stack">
+      <li>Python</li><li>FastAPI</li><li>RAG</li><li>LLMs</li><li>Search and retrieval</li><li>PostgreSQL</li><li>asyncio</li>
+    </ul>
+    <div class="btns hero-cta">
+      <a class="btn solid" href="Dhruv_Kuchhal.pdf" download>Download resume (PDF)</a>
+      <a class="btn" href="mailto:kuchhal.dhruv@gmail.com">Email me</a>
+    </div>
 
     <form class="search" role="search" onsubmit="return false">
       <label for="q">Search my work</label>
@@ -193,7 +254,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
         <ul class="facts">
           <li data-hit>Raised production RAG recall by <mark>~20%</mark> by optimizing sparse search, metadata ranking and candidate retrieval.</li>
           <li data-hit>Lifted real-time call intelligence recall by up to <mark>31%</mark> through code optimizations and Jev-based judging.</li>
-          <li data-hit>Devised ASR proper-noun correction with <mark>84%</mark> recall and <mark>95%</mark> precision at zero added latency or cost.</li>
+          <li data-hit>Devised ASR proper-noun correction achieving <mark>84%</mark> recall and <mark>95%</mark> precision with under <mark>100 ms</mark> added latency.</li>
         </ul>
       </div>
     </div>
@@ -201,28 +262,15 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
     <div class="role-group" data-src="zeeproc">
       <div class="when">Jun 2025 – Jul 2026</div>
       <div>
-        <p class="org" style="margin-top:0">zeeproc, remote</p>
-        <div class="role">
-          <h3>Software Engineer</h3>
-          <p class="span">Feb 2026 – Jul 2026</p>
-          <ul class="facts">
-            <li data-hit>Redesigned a core advocacy module supporting <mark>3</mark> survey types, with analytics including sentiment analysis.</li>
-            <li data-hit>Built a SOC2-compliant file sanitization pipeline for GCS uploads, deployed across <mark>2</mark> production workflows.</li>
-            <li data-hit>Cut a critical query’s execution time by <mark>94%</mark> on a high-traffic endpoint by finding a missing filter.</li>
-            <li data-hit>Refactored an external API workflow with asyncio concurrency, reducing best-case latency by nearly <mark>50%</mark>.</li>
-            <li data-hit>Developed a provider-agnostic LLM framework supporting <mark>4</mark> providers, standardizing AI integration.</li>
-          </ul>
-        </div>
-        <div class="role">
-          <h3>Fullstack GenAI Engineering Intern</h3>
-          <p class="span">Jun 2025 – Feb 2026</p>
-          <ul class="facts">
-            <li data-hit>Built <mark>50+</mark> RESTful APIs with Python, FastAPI, PostgreSQL and SQLAlchemy ORM for B2B clients.</li>
-            <li data-hit>Designed analytics software to gate AI agents, eliminating over <mark>30%</mark> of redundant execution paths.</li>
-            <li data-hit>Turned the founder’s business requirements into database design, revamping <mark>5+</mark> tables.</li>
-            <li data-hit>Secured <mark>100%</mark> of endpoints with JWT authentication, reducing access risk.</li>
-          </ul>
-        </div>
+        <h3>Software Engineer</h3>
+        <p class="org">zeeproc, remote</p>
+        <ul class="facts">
+          <li data-hit>Cut a critical query’s execution time by <mark>94%</mark> on a high-traffic endpoint by finding a missing filter.</li>
+          <li data-hit>Refactored an external API workflow with asyncio concurrency, reducing best-case response latency by nearly <mark>50%</mark>.</li>
+          <li data-hit>Developed a provider-agnostic LLM framework supporting <mark>4</mark> providers, standardizing AI integration.</li>
+          <li data-hit>Built a SOC 2-aligned file sanitization pipeline for GCS uploads, deployed across <mark>2</mark> production workflows.</li>
+          <li data-hit>Designed and implemented analytics software to gate AI agents, eliminating over <mark>30%</mark> of redundant execution paths.</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -273,12 +321,12 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
   <div class="wrap">
     <h2>Skills</h2>
     <dl class="skills">
-      <dt>Languages</dt><dd>Python, Java, C, C++, SQL, HTML</dd>
+      <dt>AI and ML</dt><dd>LangChain, LangGraph, HuggingFace, Transformers, PyTorch, TensorFlow, Keras, Scikit-learn, spaCy, Ollama</dd>
       <dt>Backend and data</dt><dd>FastAPI, Flask, SQLAlchemy, PostgreSQL, MySQL, ChromaDB, Pytest</dd>
-      <dt>AI and ML</dt><dd>LangChain, LangGraph, PyTorch, TensorFlow, Keras, Scikit-learn, spaCy, Transformers, HuggingFace, Ollama</dd>
+      <dt>Languages</dt><dd>Python, SQL, Java, C, C++, HTML</dd>
       <dt>Data and visualization</dt><dd>NumPy, Pandas, OpenCV, Matplotlib, Plotly, Streamlit</dd>
-      <dt>Foundations</dt><dd>Data science, machine learning, signal processing, data structures, algorithms, probability and statistics, calculus, linear algebra</dd>
       <dt>Tools</dt><dd>Git, GitHub, Jupyter Notebooks, Google Colab, Microsoft Excel and PowerPoint</dd>
+      <dt>Foundations</dt><dd>Data science, machine learning, signal processing, data structures, algorithms, probability and statistics, calculus, linear algebra</dd>
     </dl>
   </div>
 </section>
@@ -304,9 +352,10 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
 <section class="block contact" id="contact">
   <div class="wrap">
     <h2>Contact</h2>
-    <p class="big">Open to conversations about retrieval, LLM systems and backend engineering.</p>
+    <p class="big">Open to conversations about search and retrieval, LLM systems and backend engineering roles.</p>
     <div class="btns">
       <a class="btn solid" href="mailto:kuchhal.dhruv@gmail.com">Email me</a>
+      <a class="btn" href="Dhruv_Kuchhal.pdf" download>Resume</a>
       <a class="btn" href="https://www.linkedin.com/in/dhruv-kuchhal-63518922a/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://github.com/FighterDhruv8" target="_blank" rel="noopener">GitHub</a>
     </div>
